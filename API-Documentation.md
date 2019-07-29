@@ -1,7 +1,7 @@
 # API Documentation
 
 ## Info
-This page is for people to understand how to Switch API works.
+This page will help you to understand how the Switch API works.
 
 ## Methods
 
